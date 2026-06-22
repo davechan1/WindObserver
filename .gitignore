@@ -1,0 +1,21 @@
+# Julia files
+deps/deps.jl
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# Packages
+manifest.toml.bak
+
+# Standard OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / Open VS Code / VSCodium
+.vscode/
+*.code-workspace
+
+# Local history (if using local history extensions)
+.history/
+
+.opencode/
